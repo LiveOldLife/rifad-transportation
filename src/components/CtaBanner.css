@@ -1,0 +1,65 @@
+.cta-banner {
+  background:
+    linear-gradient(135deg, rgba(15, 37, 71, 0.96) 0%, rgba(31, 58, 110, 0.94) 100%),
+    url('/images/port-loading.jpg') center / cover no-repeat;
+  color: var(--white);
+  padding: 80px 0;
+  position: relative;
+}
+
+.cta-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.cta-banner-text {
+  max-width: 640px;
+}
+
+.cta-banner-text .eyebrow {
+  color: var(--gold-400);
+}
+
+.cta-banner-text .eyebrow::before {
+  background: var(--gold-400);
+}
+
+.cta-banner-text h2 {
+  color: var(--white);
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.cta-banner-text p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.cta-banner-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 240px;
+}
+
+@media (max-width: 768px) {
+  .cta-banner {
+    padding: 56px 0;
+  }
+  .cta-banner-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cta-banner-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+  .cta-banner-actions .btn {
+    width: 100%;
+  }
+}

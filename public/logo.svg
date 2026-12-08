@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 227 176" width="227" height="176">
+  <rect width="227" height="176" fill="none"/>
+  <!-- approximate R + road logo as fallback -->
+  <text x="113" y="120" font-family="Arial Black, sans-serif" font-size="140" font-weight="900" fill="#1F3A6E" text-anchor="middle">R</text>
+</svg>
